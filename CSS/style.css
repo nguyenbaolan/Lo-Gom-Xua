@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    font-family: "Montserrat", sans-serif;
+}
+.heading{text-align: center;}
+.quatrinh_heading {
+    text-align: center;
+}
+.heading h1{
+    font-size: 3rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    height: 100;
+}
+.heading p{
+    font-size: 1.1rem;
+    font-size: italic;
+    color:rgb(75, 60, 0);
+    margin-bottom: 30px;
+}
+.heading--brown{color:#4b3600}
+.spacing{padding: 65px 20px;}
+.spacing{
+    padding: 85px 20px;
+}
+
+/* Header */
+header{
+    background-color: rgb(65, 38, 3);
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+.logo-hinh-anh {
+    height: auto; 
+    max-height: 60px; 
+    width: auto;
+    display: block;
+}
+ul{ padding-left: 50px; margin:0 !important;}
+header > nav > ul > li {
+     list-style: none;
+    }
+header > nav > ul > li:hover{
+    background-color: #ccc;
+    color: #000;}
+header > nav > ul > li:hover a{
+    color: #000;}
+header > nav > ul > li:hover i{
+    color: #000;}
+header nav ul{ display: flex}
+header nav > ul a {
+    text-decoration:none;
+    padding: 12px 24px;
+    display:block; 
+    color:white;
+    font-size: 1.1rem; 
+    text-transform: uppercase;}
+header nav > ul a:hover{ background-color: #ccc;}
+.nav__more{ 
+    display: flex;
+    position: relative; 
+    align-items: center; z-index: 1050; background-color: #4b3600;}
+
+.header__search > i{ 
+    color: #fff;
+    font-size: 1rem; 
+    padding: 14px 24px;}
+.nav__more > a{
+    padding-right: 5px;
+}
+.header__search>i:hover{ background-color: rgb(162, 0, 0);}
+.nav__more > i { color: white; padding-right: 24px;}
+.nav__more .nav__item { 
+    position: absolute;
+    top:100%;
+    left:0;
+    background-color: white;
+    width: 150%;
+    opacity: 0;
+}
+.nav__more:hover .nav__item{
+    opacity: 1;
+}
+.nav__more .nav__item a{
+    color:black;
+    text-transform: capitalize;
+    display: block;
+    padding: 10px 5px;
+    
+}
+/* Carousel */
+.carouselgom img { 
+    height: 600px;
+    width: 100%; 
+    object-fit: cover; 
+    z-index: 1; object-position: top;}
+
+/* Qua trinh phat trien */
+h3 {
+    text-align: center;
+}
+.quatrinh_content {
+    max-width: 800px;
+    margin:0 auto;
+}
+.quatrinh_heading > p {
+    font-style: italic;
+}
+.quatrinh_content > p{
+    text-align: justify;
+    line-height: 1.2 rem;
+    word-spacing: 1px;
+}
+.nhasanglap {
+    display: flex;
+}
+
+.nhasanglap_item {
+    width: 160px;
+}
+.nhasanglap_item h5{
+    font-size: 1rem;
+    padding-bottom: 20px;
+    text-align: center;
+}
+.nhasanglap_item img{
+    width: 100%;
+}
+.quatrinh_heading{
+    margin-top: 50px;
+}
+.nhasanglap {
+    margin-bottom: 50px;
+    justify-content: space-between;
+    gap:20px;
+    display: flex;
+    padding: 0 20px;
+}
+/* sanpham */
+.sanpham{
+    background-color: rgb(255, 247, 236);
+}
+.sanpham_content{
+    max-width:1200px; 
+    margin: 0 auto;
+    justify-content: space-between;
+    gap:20px;
+    display: flex;
+    padding: 0 20px;}
+
+.sanpham_item{
+    background-color: #fff; 
+    width:calc((100% - 60px) / 4);}
+
+.sanpham_item img{width:100%;}
+
+.sanpham_item p{margin: 0; 
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;}
+
+.sanpham_item p:last-of-type{
+    padding-left: 30px;
+    line-height: 1.4rem;} 
+.sanpham_item h6{
+    font-size: 1.1rem;
+    padding: 20px 30px 10px;
+    margin: 0;
+}
+.sanpham_item p:first-of-type{
+    opacity: 0.6;
+    padding: 0 30px 10px;
+}
+.sanpham_item button{
+    padding: 10px 30px;
+    margin: 15px 30px 15px 30px;
+    border: none;
+    background-color: #4b3600;
+    color:antiquewhite;  
+}  
+.sanpham_item button:hover{
+    background-color: bisque;
+    color:#4b3600
+} 
+.buy-link {text-decoration: none;}
+
+/* CONTACT */
+.contact_heading > h1{
+    text-align: center;
+    font-size: 30px;
+}
+.contact_heading > p{
+    text-align: center;
+    font-style: italic;
+}
+
+.contact_content {
+    display:flex;
+    justify-content: space-between;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.contact_left .contact_item{
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+.contact_left .contact_item p{
+    font-size: 1.2rem;
+    margin: 0;
+    margin-left: 20px;
+}
+.contact_right .contact_input{
+    display: flex;
+    margin-bottom: 10px;
+}
+.contact_right input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+.contact_input input:first-of-type{
+    margin-right: 20px;
+}
+.contact_right button{
+    float: right;
+    margin-top: 15px;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    border: none;
+    background-color: #000;
+    color: #fff;
+}
+.contact_right button:hover{
+    background-color: #ccc;
+    color: #000;
+}
+
+/* IMAGINE */
+.imagine{
+    background-image: url('https://sangom.vn/wp-content/uploads/2022/07/bao-tang-gom-bat-trang-31.jpg');
+    width: 100%;
+    height: 700px;
+    background-size: cover;
+    filter: grayscale(50%);
+    margin: 75px 0;
+    background-position: center 75%;
+}
+/* FOOTER */
+footer{
+    color: #a0a0a0;
+    text-align: center;
+    margin-bottom: 85px;
+}
+footer .footer_icon{
+    width: 100%;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+footer p a{
+    color: #a0a0a0;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bình vôi phú quý- Chi Tiết Sản Phẩm</title>
+    <link rel="stylesheet" href="./CSS/stylephu.css"> </head>
+     <!-- Font chu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<body>
+
+    <main class="product-detail-container">
+        <div class="product-header">
+            <h1>Bình vôi phú quý</h1>
+        </div>
+    <hr>
+        <div class="product-content">
+            <div class="product-gallery">
+            <img src="./IMAGE/hinhb.png" alt="Bình vôi phú quý" class="main-image" id="mainImage">
+    
+            <div class="thumbnail-list">
+            <img src="./IMAGE/hinhb.png" alt="Góc 1" class="thumbnail active" data-full-image="./IMAGE/hinhb.png">
+              <img src="./IMAGE/hinhbtrenxuong.png" alt="Góc 2" class="thumbnail" data-full-image="./IMAGE/hinhbtrenxuong.png">
+              <img src="./IMAGE/hinhbduoilen.png" alt="Cận cảnh" class="thumbnail" data-full-image="./IMAGE/hinhbduoilen.png">
+            </div>
+        </div>
+
+            <div class="product-info">
+                <div class="price-section">
+                    <span class="current-price">220,000 VND</span>
+                </div>
+                
+                <p class="short-description">Đất trời hội tụ. Mẫu bình có kiểu dáng độc đáo, tượng trưng cho sự sung túc và quý phái, thích hợp làm quà tặng hoặc trang trí không gian sang trọng.</p>
+                <hr>
+                <div class="quantity-selector">
+                    <label for="quantity">Số lượng:</label>
+                    <input type="number" id="quantity" name="quantity" value="1" min="1" max="10">
+                </div>
+
+                <div class="action-buttons">
+                    <button class="add-to-cart-btn">THÊM VÀO GIỎ</button>
+                    <button class="buy-now-btn">MUA NGAY</button>
+                </div>
+                
+                <hr>
+
+                <h3>Thông số kỹ thuật:</h3>
+                <ul class="specifications">
+                    <li>Chất liệu: Gốm sứ cao cấp, tráng men</li>
+                    <li>Kích thước: Cao 25cm, Đường kính miệng 10cm</li>
+                    <li>Màu sắc: Nâu đất tự nhiên</li>
+                    <li>Xuất xứ: Làng nghề thủ công Việt Nam</li>
+                </ul>
+        <div class="full-description">
+            <h2>Chi tiết sản phẩm & Chính sách</h2>
+            <p>Bình hoa Sắc Thắm được nung ở nhiệt độ cao, đảm bảo độ bền và màu men vĩnh cửu. 
+            <br>Thiết kế mang phong cách truyền thống kết hợp hiện đại, dễ dàng phối hợp với nhiều loại hoa và không gian.</p>
+            <h3>Chính sách giao hàng</h3>
+            <p>Giao hàng toàn quốc. Đổi trả trong 7 ngày nếu sản phẩm bị lỗi do nhà sản xuất.</p>
+        </div>
+
+        </div>
+        </div>
+
+    </main>
+
+<script>
+
+    const mainImage = document.getElementById('mainImage');
+    const thumbnails = document.querySelectorAll('.thumbnail');
+    thumbnails.forEach(thumbnail => {
+        thumbnail.addEventListener('click', function() {
+
+            const newImageSrc = this.getAttribute('data-full-image');
+            mainImage.src = newImageSrc;
+            thumbnails.forEach(t => t.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+</script>
+</body>
+</html>

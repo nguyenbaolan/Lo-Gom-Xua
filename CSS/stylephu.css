@@ -1,0 +1,147 @@
+
+html, body{
+    font-family: "Montserrat", sans-serif;
+}
+body {  
+    background-color: #fff3e4; 
+    background-attachment: fixed;  
+    background-size: cover; 
+    margin: 0;}
+
+.product-detail-container {
+    width: 100vw;
+    padding: 0 20px;
+    min-height: 100vh;
+    box-sizing: border-box; }
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    margin-top: 40px;
+    color:#4b3600
+}
+
+.product-content {
+    display: flex;
+    gap: 40px;
+}
+
+.product-gallery {
+    flex: 1;
+}
+
+.main-image {
+    width: 40vw;
+    height: 90vh;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.thumbnail-list {
+    display: flex;
+    gap: 10px;
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    opacity: 0.7;
+    border: 2px solid transparent;
+}
+
+.thumbnail.active, .thumbnail:hover {
+    opacity: 1;
+    border-color: #4b3600;
+}
+
+/* THÔNG TIN VÀ MUA HÀNG */
+.product-info {
+    width: 60vw;
+    text-align: left;
+}
+
+.price-section {
+    margin: 15px 0;
+}
+
+.current-price {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #4b3600;
+}
+
+.short-description {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Nút Mua hàng */
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    color: rgb(79, 62, 0);
+    font-size: 1.1em;
+}
+
+.quantity-selector label {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.quantity-selector input[type="number"] {
+    width: 60px;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 1em;
+}
+h2,h3{color: rgb(52, 42, 3); font-size: 1.1em;}
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+.action-buttons button {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-btn {
+    background-color: #694819; 
+    color: white;
+}
+
+.buy-now-btn {
+    background-color: transparent;
+    border: 2px solid #694819;
+    color: #694819;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #4b3600;
+}
+
+.buy-now-btn:hover {
+    background-color: #e4e4e4;
+}
+
+.specifications {
+    list-style: none;
+    padding-left: 0;
+}
+
+.specifications li {
+    margin-bottom: 5px;
+}
