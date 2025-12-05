@@ -29,17 +29,17 @@ html, body{
 }
 
 /* Header */
-header{
+header {
     background-color: rgb(65, 38, 3);
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
     top: 0;
-    position: fixed;
-    z-index: 1000
+    position: sticky;  
+    z-index: 1000;
 }
-body {padding-top: 70px; overflow-x: hidden;}
+body { padding-top: 0; }  
 .logo-hinh-anh {
     height: auto; 
     max-height: 50px; 
