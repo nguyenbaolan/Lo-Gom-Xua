@@ -34,11 +34,12 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: fixed;
     width: 100%;
-    z-index: 1000;
-    padding: 0 10px;
+    top: 0;
+    position: fixed;
+    z-index: 1000
 }
+body {padding-top: 70px; overflow-x: hidden;}
 .logo-hinh-anh {
     height: auto; 
     max-height: 50px; 
@@ -62,7 +63,7 @@ header nav > ul a {
     padding: 12px 15px;
     display:block; 
     color:white;
-    font-size: 0.9rem; 
+    font-size: 1.1rem;
     text-transform: uppercase;}
 header nav > ul a:hover{ background-color: #ccc;}
 .nav__more{ 
@@ -103,9 +104,6 @@ header nav > ul a:hover{ background-color: #ccc;}
     width: 100%; 
     object-fit: cover; 
     z-index: 1; object-position: top;}
-.carouselgom {
-    margin-top: 60px;
-}
 
 /* Qua trinh phat trien */
 h3 {
