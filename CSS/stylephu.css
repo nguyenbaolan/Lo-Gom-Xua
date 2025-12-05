@@ -1,18 +1,25 @@
 
 html, body{
     font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
 }
 body {  
     background-color: #fff3e4; 
     background-attachment: fixed;  
     background-size: cover; 
-    margin: 0;}
+    margin: 0;
+    overflow-x: hidden;
+}
 
 .product-detail-container {
-    width: 100vw;
+    width: 100%;
+    max-width: 100vw;
     padding: 0 20px;
     min-height: 100vh;
-    box-sizing: border-box; }
+    box-sizing: border-box;
+    margin: 0;
+}
 
 h1 {
     font-size: 3rem;
@@ -21,29 +28,36 @@ h1 {
     text-transform: uppercase;
     margin-bottom: 15px;
     margin-top: 40px;
-    color:#4b3600
+    color:#4b3600;
+    word-wrap: break-word;
 }
 
 .product-content {
     display: flex;
     gap: 40px;
+    flex-wrap: wrap;
 }
 
 .product-gallery {
     flex: 1;
+    min-width: 300px;
 }
 
 .main-image {
-    width: 40vw;
-    height: 90vh;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    max-height: 90vh;
     border: 1px solid #e0e0e0;
     margin-bottom: 10px;
     margin-top: 20px;
+    object-fit: cover;
 }
 
 .thumbnail-list {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
 .thumbnail {
@@ -52,6 +66,7 @@ h1 {
     cursor: pointer;
     opacity: 0.7;
     border: 2px solid transparent;
+    flex-shrink: 0;
 }
 
 .thumbnail.active, .thumbnail:hover {
@@ -61,7 +76,8 @@ h1 {
 
 /* THÔNG TIN VÀ MUA HÀNG */
 .product-info {
-    width: 60vw;
+    flex: 1;
+    min-width: 250px;
     text-align: left;
 }
 
@@ -144,4 +160,127 @@ h2,h3{color: rgb(52, 42, 3); font-size: 1.1em;}
 
 .specifications li {
     margin-bottom: 5px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 1024px) {
+    .main-image {
+        max-width: 400px;
+    }
+    .thumbnail {
+        width: 70px;
+        height: 70px;
+    }
+    h1 {
+        font-size: 2.2rem;
+    }
+    .current-price {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .product-gallery {
+        min-width: 100%;
+    }
+    .product-info {
+        min-width: 100%;
+        width: 100%;
+    }
+    h1 {
+        font-size: 1.8rem;
+        margin-top: 20px;
+    }
+    .current-price {
+        font-size: 1.8rem;
+    }
+    .main-image {
+        max-width: 100%;
+        max-height: 400px;
+    }
+    .short-description {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+    .action-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .action-buttons button {
+        width: 100%;
+    }
+    h2, h3 {
+        font-size: 1rem;
+    }
+    .specifications li {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-detail-container {
+        padding: 0 10px;
+    }
+    h1 {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+        margin-top: 15px;
+    }
+    .current-price {
+        font-size: 1.5rem;
+    }
+    .main-image {
+        max-height: 300px;
+        margin-bottom: 15px;
+    }
+    .thumbnail {
+        width: 60px;
+        height: 60px;
+    }
+    .thumbnail-list {
+        gap: 8px;
+    }
+    .price-section {
+        margin: 10px 0;
+    }
+    .short-description {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+    .quantity-selector {
+        font-size: 1rem;
+    }
+    .quantity-selector input[type="number"] {
+        width: 50px;
+        padding: 6px;
+        font-size: 0.9rem;
+    }
+    .action-buttons button {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+    h2 {
+        font-size: 1.1rem;
+        margin-top: 20px;
+    }
+    h3 {
+        font-size: 1rem;
+    }
+    .specifications {
+        padding-left: 0;
+        margin-left: 0;
+    }
+    .specifications li {
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+        padding-left: 0;
+    }
+    .full-description p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
 }
